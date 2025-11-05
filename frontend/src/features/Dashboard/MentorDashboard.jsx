@@ -167,7 +167,7 @@ const MentorDashboard = () => {
             onClick={openCreateModule}
             className="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-md"
           >
-            + Create Module
+            Add New Module
           </button>
         </div>
 

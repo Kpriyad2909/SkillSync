@@ -37,7 +37,7 @@ const AdminDashboard = () => {
     <div className="min-h-screen bg-gray-100 p-6">
       <div className="bg-white shadow-md rounded-xl p-6 mb-6">
         <h2 className="text-2xl font-semibold text-center mb-4 text-gray-800">
-          Overview
+          Admin Dashboard
         </h2>
         <div className="flex flex-wrap justify-center gap-5">
           <div className="bg-blue-100 text-blue-700 font-medium rounded-xl shadow p-4 w-52 text-center">
@@ -58,7 +58,7 @@ const AdminDashboard = () => {
       {/* Users & Roles */}
       <div className="bg-white shadow-md rounded-xl p-6">
         <h2 className="text-2xl font-semibold text-center mb-4 text-gray-800">
-          Users & Roles
+         SkillSync Users 
         </h2>
 
         <table className="min-w-full border-collapse text-sm">

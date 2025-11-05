@@ -88,7 +88,7 @@ const LearnerDashboard = () => {
     <div className="p-6 bg-gray-100 min-h-screen">
       <h2 className="text-2xl font-bold text-center mb-6">Learner Dashboard</h2>
       <div className="bg-white shadow rounded-lg p-6 mb-8">
-        <h3 className="text-xl font-semibold mb-4">Your Enrolled Modules</h3>
+        <h3 className="text-xl font-semibold mb-4">Enrolled Modules</h3>
         {enrolledModules.length > 0 ? (
           <div className="overflow-x-auto">
             <table className="min-w-full table-auto border border-gray-200">
@@ -168,7 +168,7 @@ const LearnerDashboard = () => {
       </div>
 
       <div className="bg-white shadow rounded-lg p-6">
-        <h3 className="text-xl font-semibold mb-4">Available Modules</h3>
+        <h3 className="text-xl font-semibold mb-4">Modules available to enroll</h3>
         {availableModules.length > 0 ? (
           <div className="overflow-x-auto">
             <table className="min-w-full table-auto border border-gray-200">
